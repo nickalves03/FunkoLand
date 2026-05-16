@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #e6f4f1;
+    color: #234040;
+}
+
+header {
+    background-color: #0f766e;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+header button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #14b8a6;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+header button:hover {
+    background-color: #0d9488;
+}
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #115e59;
+}
+
+.grid-produto {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.produto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(15, 118, 110, 0.15);
+    transition: transform 0.2s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+        width: 120px;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        border: 3px solid #111;
+        display: block;
+        margin: 0 auto 15px;
+}
+
+.produto h3 {
+    margin-bottom: 10px;
+    color: #0f766e;
+}
+
+.produto p {
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #0d9488;
+}
+
+.produto button {
+    padding: 10px;
+    width: 100%;
+    border: none;
+    background-color: #14b8a6;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.produto button:hover {
+    background-color: #0f766e;
+}
+
+.item-carrinho {
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(15, 118, 110, 0.1);
+}
+
+.controles button {
+    margin: 0 5px;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn-remover {
+    background-color: #0f766e;
+    color: white;
+}
+
+.btn-remover:hover {
+    background-color: #115e59;
+}
+
+.btn-finalizar {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #14b8a6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-finalizar:hover {
+    background-color: #0f766e;
+}
+
+.btn-voltar {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #0f766e;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: #115e59;
+}
+
+.oculto {
+    display: none;
+}
